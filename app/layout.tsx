@@ -12,7 +12,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="sv">
       <body className="min-h-screen bg-stone-50 text-stone-900">
         <Nav />
-        <main className="max-w-3xl mx-auto px-6 py-10">{children}</main>
+        <main className="ml-16 px-10 py-10">
+          <div className="max-w-3xl">{children}</div>
+        </main>
       </body>
     </html>
   );
